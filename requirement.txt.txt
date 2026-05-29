@@ -1,0 +1,12 @@
+Technologies Used
+
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+
+
+Libraries
+pip install pandas numpy matplotlib seaborn
+python descriptive_analytics_in_data_analytics_&_visualization_.py
